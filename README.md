@@ -1,4 +1,6 @@
-# PANGEA 1.2 — One Language for People, Machines, and Minds
+# 🌍 PANGEA 1.2 — One Language for People, Machines, and Minds
+
+![Free Programming Language](https://img.shields.io/badge/Free-Programming%20Language-blue) [![Agensi.io](https://img.shields.io/badge/Agensi.io-Free%20AI%20Skills-purple)](https://www.agensi.io)
 
 Pangea is a small programming language that reads like English and is built
 for a world where humans, AI models, and computers all talk to each other.
@@ -134,3 +136,14 @@ Double-clicking any `.pangea` file runs it.
 - The Windows installer is a PowerShell script, not a compiled `.exe` —
   this machine has no Windows compiler. It does the same job: install
   folder, PATH, shortcuts, and file association.
+
+
+## 🔑 Keywords
+
+pangea, programming language, plain english programming, natural language programming, ai agents, llm, human computer interaction, language design, universal language, prompt engineering, ai agent skill
+
+## 🔗 More by MegaArtAiKing
+
+Free AI skills and projects on [Agensi.io](https://www.agensi.io) and GitHub: [Universal Brain](https://github.com/megaartaiking-cmd/universal-ai-upgrade), [Viral Faceless Shorts Machine](https://github.com/megaartaiking-cmd/viral-faceless-shorts-machine), [Awwwards Website Designer](https://github.com/megaartaiking-cmd/awwwards-website-designer), [Faceless YouTube Automation](https://github.com/megaartaiking-cmd/faceless-youtube-automation), [Code Debugger](https://github.com/megaartaiking-cmd/code-debugger-incident-fixer), and more at https://github.com/megaartaiking-cmd
+
+⭐ Star this repo if it helps you.
