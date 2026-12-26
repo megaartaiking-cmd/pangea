@@ -147,3 +147,18 @@ pangea, programming language, plain english programming, natural language progra
 Free AI skills and projects on [Agensi.io](https://www.agensi.io) and GitHub: [Universal Brain](https://github.com/megaartaiking-cmd/universal-ai-upgrade), [Viral Faceless Shorts Machine](https://github.com/megaartaiking-cmd/viral-faceless-shorts-machine), [Awwwards Website Designer](https://github.com/megaartaiking-cmd/awwwards-website-designer), [Faceless YouTube Automation](https://github.com/megaartaiking-cmd/faceless-youtube-automation), [Code Debugger](https://github.com/megaartaiking-cmd/code-debugger-incident-fixer), and more at https://github.com/megaartaiking-cmd
 
 ⭐ Star this repo if it helps you.
+
+
+## Write Your First Program in 2 Minutes
+
+1. Copy `examples/hello.pangea` to a new file, for example `myfirst.pangea`.
+2. Change the text in its `say` line to your own message, and try changing a number in a `let` line to see arithmetic update the result.
+3. Run it:
+
+   ```bash
+   pangea myfirst.pangea
+   ```
+
+4. If something is unclear, run the same file with `--plain` to see the plain-English explanation of each line, then compare it with the examples in `examples/`.
+
+Tip: change one line at a time and re-run. Small steps make it obvious which line caused any error — especially with `strict:` mode on.
