@@ -162,3 +162,17 @@ Free AI skills and projects on [Agensi.io](https://www.agensi.io) and GitHub: [U
 4. If something is unclear, run the same file with `--plain` to see the plain-English explanation of each line, then compare it with the examples in `examples/`.
 
 Tip: change one line at a time and re-run. Small steps make it obvious which line caused any error — especially with `strict:` mode on.
+
+
+## Which Example Should You Read Next?
+
+The files in `examples/` build on each other. A good order for a first sitting:
+
+1. **`hello.pangaea`** — `say`, `let`, and arithmetic; the smallest complete program.
+2. **`guess.pangaea`** — adds `ask` and `while`, so the program reacts to your input.
+3. **`fizzbuzz.pangaea`** — loops plus decisions, the classic test of both together.
+4. **`todo.pangaea`** — lists, functions, and saving to a file: your first "real app" shape.
+5. **`conversation.pangaea`** — a human, an AI, and a computer linked in one room.
+6. **`admin.pangaea`** — last, once the basics feel easy: admin grants, `check` statements, and strict no-room-for-error mode.
+
+Run each one before reading it, then change a single line and run it again — you will learn faster from the difference than from the listing alone.
